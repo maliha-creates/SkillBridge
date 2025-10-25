@@ -1,50 +1,39 @@
-# Welcome to your Expo app 👋
+# 🚀 SkillBridge
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**SkillBridge** is a community-driven learning platform where **skilled volunteers teach others online** — and earn recognition for *teaching*, not just learning.  
+It empowers underserved youth to build digital skills, foster leadership, and create real change through peer-to-peer mentorship.
 
-## Get started
+> 🌍 “Bridging skills. Building futures.”
 
-1. Install dependencies
+---
 
-   ```bash
-   npm install
-   ```
+## 🎯 Our Goal
 
-2. Start the app
+The goal of **SkillBridge** is simple yet ambitious —  
+to **close the digital skill gap** by connecting talented volunteers with learners who lack access to quality education.  
+Through mentorship, workshops, and certified teaching sessions, SkillBridge aims to:
+- Democratize digital education for everyone  
+- Build confidence in volunteer educators  
+- Promote community-driven empowerment  
+- Make digital skills a right, not a privilege  
 
-   ```bash
-   npx expo start
-   ```
+---
 
-In the output, you'll find options to open the app in a
+## ✨ Core Features
+- 👩‍🏫 **Volunteer Teaching System** — Skilled users can teach subjects or courses to others online.  
+- 📜 **Certificate Generation** — Instructors earn verified certificates for their teaching contributions.  
+- 🔒 **Secure Authentication** — Firebase Auth for login and user data protection.  
+- 🔄 **Real-Time Database** — Firestore for instant communication and session updates.  
+- 💬 **Community Interaction** — Encourage collaboration and mentorship within groups.  
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+---
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🧠 Tech Stack
+- **React Native (Expo)** — Cross-platform mobile framework  
+- **Firebase** — Authentication, Firestore Database, Storage  
+- **TypeScript** — Strong typing and clean development  
+- **Git & GitHub** — Version control and collaboration  
 
-## Get a fresh project
+---
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## 🧩 Folder Structure
